@@ -8,7 +8,7 @@ repository = "https://github.com/nari-lang/zed-nari.git"
 
 [grammars.nari]
 repository = "https://github.com/nari-lang/tree-sitter-nari"
-rev = "5a0d8f536ac538b3c97f233b4f5c3c939bc43db6"
+rev = "f0e8c9b0f8789de6d032c9aa619a7d79710ba2f7"
 
 [language_servers.nari-lsp]
 name = "nari-lsp"
